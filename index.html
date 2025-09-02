@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Página</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header class="navbar">
+        <h2>Minha Página</h2>
+        <nav>
+            <a href="#" class="nav__link">Início</a>
+            <a href="#" class="nav__link">Sobre</a>
+            <a href="#" class="nav__link">Serviços</a>
+            <a href="#" class="nav__link">Contato</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        
+        <section class="card destaque">
+            <h1>Bem-vindo(a)!</h1>
+            <p class="introducao">Esta é uma atividade de <strong>CSS avançado</strong> com layout moderno.</p>
+            <button class="btn">Começar</button>
+        </section>
+
+        <section class="card sobre">
+            <h2>Sobre</h2>
+            <p>
+                Nesta página você praticará seletores avançados, pseudo-classes, pseudo-elementos, 
+                transições, box model, posicionamento e layout com <b>Flexbox e CSS Grid</b>.
+            </p>
+            <ul>
+                <li>✔ Seletores combinados e de atributo</li>
+                <li>✔ Pseudo-classes (:hover, :focus, :first-child)</li>
+                <li>✔ Pseudo-elementos (::before, ::after)</li>
+                <li>✔ Transições e efeitos</li>
+                <li>✔ Responsividade com @media</li>
+            </ul>
+        </section>
+
+        <aside class="card dica">
+            <h3>Dica Rápida</h3>
+            <p>Use <code>box-sizing: border-box</code> para facilitar o cálculo de larguras.</p>
+            <a href="#">Voltar ao topo</a>
+        </aside>
+
+        <section class="card servicos">
+            <h2>Serviços</h2>
+            <div class="grid-servicos">
+                <div class="servico">
+                    <h4>Layout Responsivo</h4>
+                    <p>Monte páginas que se adaptam a qualquer tela.</p>
+                    <a href="#">Saiba mais</a>
+                </div>
+                <div class="servico">
+                    <h4>Componentes Reutilizáveis</h4>
+                    <p>Crie cartões, botões e barras de navegação escaláveis.</p>
+                    <a href="#">Saiba mais</a>
+                </div>
+                <div class="servico">
+                    <h4>Acessibilidade</h4>
+                    <p>Aprenda boas práticas para tornar seu UI acessível.</p>
+                    <a href="#">Saiba mais</a>
+                </div>
+            </div>
+        </section>
+
+        <aside class="card links">
+            <h3>Links Úteis</h3>
+            <ul>
+                <li><a href="https://www.w3.org/TR/CSS/" target="_blank">W3C CSS</a></li>
+                <li><a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" target="_blank">MDN CSS</a></li>
+                <li><a href="https://caniuse.com/" target="_blank">Can I Use</a></li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 - Página de Exemplo com HTML + CSS Avançado</p>
+    </footer>
+
+</body>
+</html>
